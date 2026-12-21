@@ -35,7 +35,7 @@ footer{padding:28px 0;color:#718197;font-size:11px}.footer-row{display:flex;just
 <body><div class="topline"></div>
 <header><div class="shell" style="display:flex;align-items:center;justify-content:space-between;width:min(var(--max),calc(100% - 44px))">
 <a class="brand" href="#"><span class="brand-mark">G</span><span>GARUD<span>X</span></span></a>
-<nav class="navlinks" id="navlinks"><a href="#products">Products</a><a href="#services">Services</a><a href="#process">How it works</a><a href="#custom-build" class="nav-cta">Start a project ↗</a></nav>
+<nav class="navlinks" id="navlinks"><a href="#products">Products</a><a href="#services">Services</a><a href="#process">How it works</a><a href="custom-build.html" class="nav-cta">Custom development ↗</a></nav>
 <button class="menu" id="menu" aria-label="Toggle navigation">☰</button></div></header>
 <main>
 <div class="shell">
@@ -53,17 +53,7 @@ footer{padding:28px 0;color:#718197;font-size:11px}.footer-row{display:flex;just
 <article class="card"><div class="card-icon">◇</div><h3>Custom Software</h3><p>Dashboards, business tools and tailored software that simplify everyday work.</p></article>
 </div></section>
 
-<section class="content" id="custom-build"><div class="custom">
-<div class="custom-copy"><div class="eyebrow">YOUR IDEA STARTS HERE</div><h2>Have an idea?<br><span class="shine">Let’s build it.</span></h2><p>Tell us what you want to create. Whether it’s an app, website or a completely new digital product, send us your requirements and start a conversation with GARUDX.</p><ul class="benefits"><li>Made to match your requirements</li><li>Discuss features before development</li><li>Clear project enquiry via WhatsApp</li><li>For individuals, creators and businesses</li></ul></div>
-<form id="custom-form"><div class="form-title">Request a custom build</div><div class="form-sub">A few details will help us understand your idea.</div>
-<div class="form-grid">
-<div class="field"><label for="customer-name">YOUR NAME *</label><input id="customer-name" name="name" placeholder="Full name" required></div>
-<div class="field"><label for="customer-contact">EMAIL OR PHONE</label><input id="customer-contact" name="contact" placeholder="Contact details"></div>
-<div class="field"><label for="project-type">WHAT DO YOU NEED? *</label><select id="project-type" name="project"><option>Android application</option><option>Website</option><option>Web application</option><option>Custom software / dashboard</option><option>Other idea</option></select></div>
-<div class="field"><label for="budget">ESTIMATED BUDGET</label><select id="budget" name="budget"><option>Not sure yet</option><option>Under ₹5,000</option><option>₹5,000 – ₹15,000</option><option>₹15,000 – ₹50,000</option><option>₹50,000+</option></select></div>
-<div class="field full"><label for="project-details">DESCRIBE YOUR IDEA *</label><textarea id="project-details" name="details" placeholder="What should it do? Which features do you need?" required></textarea></div>
-</div><button class="btn" type="submit">Send project enquiry on WhatsApp ↗</button><p class="form-note">No payment is taken here. This opens WhatsApp with your enquiry for you to review and send.</p>
-</form></div></section>
+<section class="content" id="custom-build"><div class="contact-band"><div><div class="eyebrow">CUSTOM DEVELOPMENT</div><h2>Need something built for you?</h2><p>Explore our custom app, website and software development service on its own page.</p></div><a class="btn" href="custom-build.html">Explore custom development ↗</a></div></section>
 
 <section class="content" id="process"><div class="section-top"><div><div class="eyebrow">A CLEAR PROCESS</div><h2>From idea to launch.</h2></div><p>Start with a conversation. We’ll understand the goal and discuss a practical way forward.</p></div><div class="steps">
 <div class="step"><div class="step-no">01 / DISCOVER</div><h3>Share your idea</h3><p>Tell us what you want to build and who it is for.</p></div>
@@ -92,8 +82,8 @@ const list=document.getElementById("product-list");
  const link=document.createElement("a");link.className="small-link";link.textContent="Enquire / Buy ↗";link.href=p.link||wa("Hi GARUDX, I am interested in "+p.name+".");link.target="_blank";link.rel="noopener";
  bottom.append(price,link);card.append(icon,title,desc,bottom);list.append(card);
 });
-if(!list.children.length){const empty=document.createElement("div");empty.className="empty-products";const title=document.createElement("b");title.textContent="Our product shelf is getting ready.";const msg=document.createElement("span");msg.textContent="New GARUDX apps will appear here. Looking for something made just for you? Use the custom build form and tell us what you need.";empty.append(title,msg);list.append(empty);}
-document.getElementById("custom-form").addEventListener("submit",e=>{
+if(!list.children.length){const empty=document.createElement("div");empty.className="empty-products";const title=document.createElement("b");title.textContent="Our product shelf is getting ready.";const msg=document.createElement("span");msg.textContent="New GARUDX digital products will be listed here as they become available. Check back for product updates.";empty.append(title,msg);list.append(empty);}
+const customForm=document.getElementById("custom-form");\nif(customForm) customForm.addEventListener("submit",e=>{
  e.preventDefault();const d=new FormData(e.currentTarget);
  const message=["GARUDX — CUSTOM PROJECT ENQUIRY","Name: "+d.get("name"),"Email / phone: "+(d.get("contact")||"Not provided"),"Project type: "+d.get("project"),"Estimated budget: "+d.get("budget"),"Idea and features: "+d.get("details")].join("\n");
  window.open(wa(message),"_blank","noopener");
