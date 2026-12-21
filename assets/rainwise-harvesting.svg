@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+<title id="title">Rainwise rainwater harvesting system</title><desc id="desc">A modern home collects rainwater from its roof through gutters into a blue storage tank, surrounded by greenery.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#102d49"/><stop offset="1" stop-color="#071522"/></linearGradient>
+ <linearGradient id="roof" x2="0" y2="1"><stop stop-color="#5d91a8"/><stop offset="1" stop-color="#244d68"/></linearGradient>
+ <linearGradient id="wall" x2="1" y2="1"><stop stop-color="#f4f3e8"/><stop offset="1" stop-color="#a9c4c7"/></linearGradient>
+ <linearGradient id="tank" x2="1" y2="1"><stop stop-color="#33b9ed"/><stop offset=".5" stop-color="#0879b9"/><stop offset="1" stop-color="#064a85"/></linearGradient>
+ <linearGradient id="water" x2="0" y2="1"><stop stop-color="#66e5ed" stop-opacity=".65"/><stop offset="1" stop-color="#0879b9" stop-opacity=".1"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="900" height="560" rx="30" fill="url(#sky)"/>
+<circle cx="690" cy="110" r="105" fill="#37bde8" opacity=".12" filter="url(#glow)"/>
+<g stroke="#7ddcf3" stroke-width="3" stroke-linecap="round" opacity=".65">
+ <path d="M110 40l-17 46M190 15l-18 48M275 45l-18 48M355 8l-18 48M455 40l-17 48M540 10l-18 48M635 38l-17 48M760 18l-18 48M835 55l-18 48"/>
+ <path d="M150 112l-12 32M315 112l-12 32M500 112l-12 32M720 112l-12 32"/>
+</g>
+<path d="M0 410Q190 360 350 405T900 390V560H0Z" fill="#0b332f"/>
+<path d="M0 455Q220 410 420 455T900 430V560H0Z" fill="#125044" opacity=".8"/>
+<!-- house -->
+<path d="M215 250L455 95L700 250V440H215Z" fill="url(#wall)" stroke="#d7eff1" stroke-width="5"/>
+<path d="M170 255L455 65L740 255L715 276L455 112L195 276Z" fill="url(#roof)" stroke="#80bfd0" stroke-width="5"/>
+<path d="M455 111L455 245" stroke="#8ab6c6" stroke-width="4"/>
+<path d="M270 265H390V390H270Z" fill="#143c56" stroke="#d8eff0" stroke-width="8"/>
+<path d="M284 278H376V378H284Z" fill="#8dd8e8" opacity=".55"/>
+<path d="M330 265V390M270 328H390" stroke="#e6f4f0" stroke-width="7"/>
+<path d="M500 265H630V440H500Z" fill="#143c56" stroke="#d8eff0" stroke-width="8"/>
+<path d="M515 280H615V425H515Z" fill="#8dd8e8" opacity=".5"/>
+<path d="M565 280V425" stroke="#e6f4f0" stroke-width="7"/>
+<!-- gutter and downpipe -->
+<path d="M190 252L455 78L720 252" fill="none" stroke="#b6e5ee" stroke-width="12" stroke-linecap="round"/>
+<path d="M710 252V355H675V395" fill="none" stroke="#b6e5ee" stroke-width="13" stroke-linejoin="round"/>
+<path d="M710 252V355H675V395" fill="none" stroke="#e6ffff" stroke-width="3" opacity=".55"/>
+<!-- tank -->
+<ellipse cx="710" cy="450" rx="100" ry="19" fill="#020b16" opacity=".55"/>
+<rect x="625" y="305" width="170" height="145" rx="24" fill="url(#tank)" stroke="#8feaff" stroke-width="4"/>
+<ellipse cx="710" cy="307" rx="85" ry="18" fill="#42c6ef" stroke="#a4efff" stroke-width="4"/>
+<path d="M630 350H790M630 390H790M630 430H790" stroke="#8ee8ff" stroke-width="3" opacity=".55"/>
+<path d="M675 396H625V420" fill="none" stroke="#b6e5ee" stroke-width="11" stroke-linecap="round"/>
+<path d="M675 396H625V420" fill="none" stroke="#e6ffff" stroke-width="3" opacity=".6"/>
+<path d="M700 283V260H720V283" fill="none" stroke="#b6e5ee" stroke-width="9"/>
+<!-- plants -->
+<g fill="#2cc47b"><path d="M80 430q-48-65 4-95q20 54-4 95M91 435q-7-80 55-78q-6 58-55 78M825 440q-44-60 8-91q20 55-8 91M810 440q-8-70-63-69q5 53 63 69"/></g>
+<g fill="#8ce46c"><path d="M42 470q-16-52 26-68q12 43-26 68M130 465q5-56 51-53q-4 42-51 53M790 474q-12-54 32-69q14 42-32 69M870 468q4-49-40-54q-3 40 40 54"/></g>
+<path d="M0 510Q190 480 380 515T900 500" fill="none" stroke="url(#water)" stroke-width="8"/>
+<g fill="#9cecff"><path d="M100 170c0 17-25 17-25 0 0-12 12-27 12-27s13 15 13 27Z"/><path d="M785 190c0 14-20 14-20 0 0-10 10-22 10-22s10 12 10 22Z"/></g>
+<rect x="30" y="30" width="235" height="46" rx="23" fill="#0b6a54" stroke="#53df9c" stroke-opacity=".65"/>
+<circle cx="57" cy="53" r="10" fill="#8ef0ad"/><path d="M57 44q-9 11 0 17q9-6 0-17" fill="#087c54"/>
+<text x="78" y="60" fill="#e8fff3" font-family="Arial,sans-serif" font-size="18" font-weight="700">RAINWATER HARVESTING</text>
+<text x="40" y="530" fill="#b9eaf2" font-family="Arial,sans-serif" font-size="16" opacity=".8">COLLECT • STORE • CONSERVE</text>
+</svg>
