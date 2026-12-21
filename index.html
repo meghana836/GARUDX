@@ -30,6 +30,24 @@ form{background:#0a111b;border:1px solid #34475a;border-radius:13px;padding:23px
 footer{padding:28px 0;color:#718197;font-size:11px}.footer-row{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.footer-brand{color:#dce5ee;font:700 15px 'Space Grotesk';letter-spacing:1px}
 @media(max-width:850px){.hero-grid{grid-template-columns:1fr;gap:15px}.visual{min-height:330px}.hero{padding-top:72px}.custom{grid-template-columns:1fr;gap:30px}.cards{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.section-top{display:block}.section-top p{margin-top:10px}}
 @media(max-width:580px){.shell{width:calc(100% - 30px)}header{height:70px}.navlinks{display:none;position:absolute;top:69px;left:0;right:0;padding:18px 22px 22px;background:#0b111b;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:17px}.navlinks.open{display:flex}.navlinks .nav-cta{text-align:center}.menu{display:block}.hero{padding:65px 0 50px}h1{font-size:53px;letter-spacing:-2.7px}.intro{font-size:15px}.visual{min-height:290px}.orbit{width:260px;height:260px}.core{width:150px;height:150px}.core-symbol{font-size:53px}.float-a{right:-2px;top:14px}.float-b{left:-2px;bottom:10px}.trust-row{justify-content:flex-start}.trust-label{width:100%}section.content{padding:65px 0}.cards{grid-template-columns:1fr}.card{min-height:180px}.custom{padding:22px 16px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.steps{grid-template-columns:1fr 1fr}.contact-band{align-items:flex-start;flex-direction:column;padding:24px}.contact-band h2{font-size:24px}}
+
+/* Store section: stronger visual hierarchy and a distinct featured product */
+#products{position:relative;background:radial-gradient(ellipse at 12% 12%,#16334755,transparent 48%),linear-gradient(180deg,#0b121d 0%,#080b12 100%);border-top:1px solid #263b50}
+#products .section-top{align-items:center;margin-bottom:38px}
+#products .section-top h2{font-size:clamp(40px,5vw,58px);margin:14px 0 0}
+#products .section-top>p{font-size:15px;max-width:430px}
+#products .cards{grid-template-columns:minmax(0,780px)}
+#products .product-card{grid-column:1/-1;max-width:780px;min-height:290px;padding:34px 36px 28px 40px;position:relative;overflow:hidden;border:1px solid #45657d;border-left:5px solid var(--cyan);border-radius:18px;background:linear-gradient(118deg,#172b3d 0%,#111d2b 55%,#101722 100%);box-shadow:0 22px 60px #0005}
+#products .product-card:after{content:"";position:absolute;width:260px;height:260px;right:-115px;top:-135px;border-radius:50%;border:1px solid #6ce5ed2b;box-shadow:0 0 0 24px #6ce5ed08,0 0 0 50px #6ce5ed05;pointer-events:none}
+#products .product-card:before{content:"FEATURED DIGITAL PRODUCT";display:inline-flex;align-self:flex-start;order:0;margin-bottom:20px;padding:6px 11px;border-radius:5px;background:#6ce5ed18;border:1px solid #6ce5ed55;color:var(--cyan);font-size:10px;font-weight:700;letter-spacing:1.6px}
+#products .product-card .card-icon{width:54px;height:54px;margin-bottom:18px;border-radius:15px;background:linear-gradient(145deg,#6ce5ed2c,#7b9cff22);border:1px solid #6ce5ed77;font-size:25px}
+#products .product-card h3{font-size:clamp(22px,3vw,29px);line-height:1.25;max-width:610px;margin-bottom:12px}
+#products .product-card p{font-size:15px;line-height:1.8;max-width:650px;color:#b9c7d6}
+#products .product-card .product-bottom{position:relative;z-index:1;margin-top:24px;padding-top:20px;border-top:1px solid #ffffff20;justify-content:flex-start;gap:20px}
+#products .product-card .price{display:inline-flex;align-items:center;padding:9px 15px;border-radius:8px;background:#c8f36a;color:#14200b;font-size:17px;font-weight:700}
+#products .product-card .small-link{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:8px;background:var(--cyan);color:#07131a;font-size:13px;font-weight:700;transition:transform .2s,filter .2s}
+#products .product-card .small-link:hover{transform:translateY(-2px);filter:brightness(1.08)}
+@media(max-width:580px){#products .section-top h2{font-size:39px}#products .product-card{padding:25px 21px 22px;min-height:0}#products .product-card .product-bottom{gap:12px;flex-wrap:wrap}#products .product-card .small-link{flex:1}}
 </style>
 </head>
 <body><div class="topline"></div>
