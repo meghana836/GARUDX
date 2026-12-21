@@ -68,7 +68,7 @@ footer{padding:28px 0;color:#718197;font-size:11px}.footer-row{display:flex;just
 <section class="content" id="products"><div class="section-top"><div><div class="eyebrow">THE GARUDX STORE</div><h2>Ready to explore.</h2></div><p>Discover our digital products. Have a question about an app? Reach out and we’ll help you with the details.</p></div><div class="cards" id="product-list">
 <article class="card product-card">
   <div class="card-icon">♧</div>
-  <img class="rainwise-art" src="assets/rainwise-harvesting.svg" alt="Rainwise rainwater harvesting system collecting roof rainwater into a storage tank">
+  <img class="rainwise-art" src="https://raw.githubusercontent.com/meghana836/GARUDX/main/assets/rainwise-harvesting.svg" alt="Rainwise rainwater harvesting system collecting roof rainwater into a storage tank">
   <h3>Rainwise — Rainwater Harvesting Tool</h3>
   <p>Rainwater harvesting awareness and preliminary feasibility tool with rainfall estimates, harvest calculations, installation cost estimation and maintenance guidance.</p>
   <div class="product-bottom">
@@ -109,13 +109,13 @@ if(products.length){
  products.forEach(p=>{
  const card=document.createElement("article");card.className="card product-card";
  const icon=document.createElement("div");icon.className="card-icon";icon.textContent="▣";
- if(p.name.toLowerCase().includes("rainwise")){const art=document.createElement("img");art.className="rainwise-art";art.src="assets/rainwise-harvesting.svg";art.alt="Rainwise rainwater harvesting system collecting roof rainwater into a storage tank";card.append(art);}
+ if(p.name.toLowerCase().includes("rainwise")){const art=document.createElement("img");art.className="rainwise-art";art.src="https://raw.githubusercontent.com/meghana836/GARUDX/main/assets/rainwise-harvesting.svg";art.alt="Rainwise rainwater harvesting system collecting roof rainwater into a storage tank";card.append(icon,art);}else{card.append(icon);}
  const title=document.createElement("h3");title.textContent=p.name;
  const desc=document.createElement("p");desc.textContent=p.description||"A digital product from GARUDX Technologies.";
  const bottom=document.createElement("div");bottom.className="product-bottom";
  const price=document.createElement("span");price.className="price";price.textContent=p.price||"Contact for price";
  const link=document.createElement("a");link.className="small-link";link.textContent="Enquire / Buy ↗";link.href=p.link||wa("Hi GARUDX, I am interested in "+p.name+".");link.target="_blank";link.rel="noopener";
- bottom.append(price,link);card.append(icon,title,desc,bottom);list.append(card);
+ bottom.append(price,link);card.append(title,desc,bottom);list.append(card);
  });
 }
 if(!list.children.length){const empty=document.createElement("div");empty.className="empty-products";const title=document.createElement("b");title.textContent="Our product shelf is getting ready.";const msg=document.createElement("span");msg.textContent="New GARUDX digital products will be listed here as they become available. Check back for product updates.";empty.append(title,msg);list.append(empty);}
