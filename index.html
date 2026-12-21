@@ -48,6 +48,8 @@ footer{padding:28px 0;color:#718197;font-size:11px}.footer-row{display:flex;just
 #products .product-card .small-link{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:8px;background:var(--cyan);color:#07131a;font-size:13px;font-weight:700;transition:transform .2s,filter .2s}
 #products .product-card .small-link:hover{transform:translateY(-2px);filter:brightness(1.08)}
 @media(max-width:580px){#products .section-top h2{font-size:39px}#products .product-card{padding:25px 21px 22px;min-height:0}#products .product-card .product-bottom{gap:12px;flex-wrap:wrap}#products .product-card .small-link{flex:1}}
+#products .product-card .rainwise-art{display:block;width:100%;max-height:270px;object-fit:cover;object-position:center 55%;border-radius:12px;border:1px solid #4c8196;margin:0 0 22px;background:#10263a}
+@media(max-width:580px){#products .product-card .rainwise-art{max-height:205px}}
 </style>
 </head>
 <body><div class="topline"></div>
@@ -66,6 +68,7 @@ footer{padding:28px 0;color:#718197;font-size:11px}.footer-row{display:flex;just
 <section class="content" id="products"><div class="section-top"><div><div class="eyebrow">THE GARUDX STORE</div><h2>Ready to explore.</h2></div><p>Discover our digital products. Have a question about an app? Reach out and we’ll help you with the details.</p></div><div class="cards" id="product-list">
 <article class="card product-card">
   <div class="card-icon">♧</div>
+  <img class="rainwise-art" src="assets/rainwise-harvesting.svg" alt="Rainwise rainwater harvesting system collecting roof rainwater into a storage tank">
   <h3>Rainwise — Rainwater Harvesting Tool</h3>
   <p>Rainwater harvesting awareness and preliminary feasibility tool with rainfall estimates, harvest calculations, installation cost estimation and maintenance guidance.</p>
   <div class="product-bottom">
@@ -106,6 +109,7 @@ if(products.length){
  products.forEach(p=>{
  const card=document.createElement("article");card.className="card product-card";
  const icon=document.createElement("div");icon.className="card-icon";icon.textContent="▣";
+ if(p.name.toLowerCase().includes("rainwise")){const art=document.createElement("img");art.className="rainwise-art";art.src="assets/rainwise-harvesting.svg";art.alt="Rainwise rainwater harvesting system collecting roof rainwater into a storage tank";card.append(art);}
  const title=document.createElement("h3");title.textContent=p.name;
  const desc=document.createElement("p");desc.textContent=p.description||"A digital product from GARUDX Technologies.";
  const bottom=document.createElement("div");bottom.className="product-bottom";
