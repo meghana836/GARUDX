@@ -1,0 +1,1 @@
+// Replace the placeholder with a business email you control.\nwindow.GARUDX_CONFIG={contactEmail:"hello@example.com",products:[{name:"Your first app",description:"Replace this sample with your app details.",price:"Contact for price",link:""}]};\n
