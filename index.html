@@ -45,7 +45,17 @@ footer{padding:28px 0;color:#718197;font-size:11px}.footer-row{display:flex;just
 </div></section>
 <div class="trust"><div class="trust-row"><span class="trust-label">What we create</span><span class="trust-item">✳ Mobile Apps</span><span class="trust-item">⌘ Websites</span><span class="trust-item">◇ Custom Software</span><span class="trust-item">↗ Digital Products</span></div></div>
 
-<section class="content" id="products"><div class="section-top"><div><div class="eyebrow">THE GARUDX STORE</div><h2>Ready to explore.</h2></div><p>Discover our digital products. Have a question about an app? Reach out and we’ll help you with the details.</p></div><div class="cards" id="product-list"></div></section>
+<section class="content" id="products"><div class="section-top"><div><div class="eyebrow">THE GARUDX STORE</div><h2>Ready to explore.</h2></div><p>Discover our digital products. Have a question about an app? Reach out and we’ll help you with the details.</p></div><div class="cards" id="product-list">
+<article class="card product-card">
+  <div class="card-icon">♧</div>
+  <h3>Rainwise — Rainwater Harvesting Tool</h3>
+  <p>Rainwater harvesting awareness and preliminary feasibility tool with rainfall estimates, harvest calculations, installation cost estimation and maintenance guidance.</p>
+  <div class="product-bottom">
+    <span class="price">₹300</span>
+    <a class="small-link" href="https://wa.me/916366291897?text=Hi%20GARUDX%2C%20I%20am%20interested%20in%20the%20Rainwise%20Rainwater%20Harvesting%20Tool%20listed%20at%20%E2%82%B9300." target="_blank" rel="noopener">Enquire / Buy ↗</a>
+  </div>
+</article>
+</div></section>
 
 <section class="content" id="services"><div class="section-top"><div><div class="eyebrow">WHAT WE DO</div><h2>Built around your needs.</h2></div><p>We combine thoughtful design and practical technology to make useful digital solutions.</p></div><div class="cards">
 <article class="card"><div class="card-icon">▣</div><h3>App Development</h3><p>Android and web applications designed around your users, goals and features.</p></article>
@@ -72,6 +82,7 @@ const wa=(message)=>"https://wa.me/"+cfg.whatsappNumber+"?text="+encodeURICompon
 document.getElementById("year").textContent=new Date().getFullYear();
 document.getElementById("general-whatsapp").href=wa("Hi GARUDX Technologies, I have an enquiry.");
 const list=document.getElementById("product-list");
+list.innerHTML="";
 (cfg.products||[]).filter(p=>p.name&&p.name!=="Your first app").forEach(p=>{
  const card=document.createElement("article");card.className="card product-card";
  const icon=document.createElement("div");icon.className="card-icon";icon.textContent="▣";
