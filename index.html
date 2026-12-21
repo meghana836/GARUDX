@@ -1,3 +1,87 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GARUDX Technologies</title><style>
-*{box-sizing:border-box}body{margin:0;background:#080b16;color:#f5f7ff;font:16px/1.6 system-ui,Arial}.wrap{max-width:1100px;margin:auto;padding:24px}.nav{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #27304a;padding:12px 0}.logo{font-size:22px;font-weight:900;letter-spacing:2px}.logo b{color:#53e5ff}nav a{color:#b5bfd3;margin-left:18px;text-decoration:none}.hero{padding:90px 0 65px;max-width:780px}.eyebrow{color:#53e5ff;letter-spacing:3px;font-size:12px;font-weight:bold}h1{font-size:clamp(42px,7vw,74px);line-height:1.04;margin:16px 0}.grad{background:linear-gradient(90deg,#53e5ff,#a58aff,#ffd36a);color:transparent;background-clip:text}.muted{color:#a7b2ca}.btn{display:inline-block;padding:12px 18px;margin:12px 8px 0 0;border-radius:10px;background:linear-gradient(100deg,#6b5cff,#13b9d5);color:white;text-decoration:none;font-weight:800;border:0;cursor:pointer}.btn.alt{background:transparent;border:1px solid #33405b}section{padding:42px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:22px}.card{padding:22px;border:1px solid #293550;border-radius:16px;background:#121a2c}.card p{color:#a7b2ca}input,select,textarea{width:100%;padding:12px;margin:7px 0 14px;background:#080f20;border:1px solid #33405b;border-radius:8px;color:white}label{color:#a7b2ca;font-size:13px}.foot{border-top:1px solid #293550;padding:25px 0;color:#a7b2ca;font-size:13px}@media(max-width:600px){nav a{margin-left:8px;font-size:13px}.hero{padding-top:55px}}
-</style></head><body><div class="wrap"><header class="nav"><div class="logo">GARUD<b>X</b></div><nav><a href="#apps">Apps</a><a href="#services">Services</a><a href="#contact">Contact</a></nav></header><main><div class="hero"><div class="eyebrow">GARUDX TECHNOLOGIES</div><h1>Build. <span class="grad">Innovate.</span> Lead.</h1><p class="muted">Discover digital products or partner with us to turn your app and website ideas into reality.</p><a class="btn" href="#apps">Explore apps</a><a class="btn alt" href="#contact">Start a project</a></div><section id="apps"><div class="eyebrow">DIGITAL PRODUCTS</div><h2>Our apps</h2><p class="muted">Our catalogue is growing. Contact us for product availability and purchase details.</p><div class="grid" id="products"></div></section><section id="services"><div class="eyebrow">WHAT WE DO</div><h2>Digital solutions, built around you.</h2><div class="grid"><article class="card"><h3>Custom app development</h3><p>Android and web apps designed around your requirements.</p></article><article class="card"><h3>Website development</h3><p>Responsive websites for businesses, creators and new ideas.</p></article><article class="card"><h3>Software solutions</h3><p>Useful digital tools and tailored software experiences.</p></article></div></section><section id="contact"><div class="eyebrow">LET'S TALK</div><h2>Tell us what you need.</h2><p class="muted">Contact GARUDX directly on WhatsApp for app purchases, custom development and project enquiries.</p><form id="form"><label>Name</label><input name="name" required><label>Email</label><input name="email" type="email" required><label>Enquiry type</label><select name="type"><option>Buying an app</option><option>Custom app development</option><option>Website development</option><option>Other</option></select><label>Details</label><textarea name="details" rows="5" required></textarea><button class="btn">Send enquiry</button></form></section></main><footer class="foot">© <span id="year"></span> GARUDX Technologies · Build. Innovate. Lead.</footer></div><script src="store-config.js"></script><script>document.getElementById('year').textContent=new Date().getFullYear();(GARUDX_CONFIG.products||[]).forEach(p=>{let c=document.createElement('article');c.className='card';let h=document.createElement('h3');h.textContent=p.name;let d=document.createElement('p');d.textContent=p.description;let price=document.createElement('strong');price.textContent=p.price||'Contact for price';let a=document.createElement('a');a.className='btn';a.textContent='Enquire / Buy';a.href=p.link||'https://wa.me/'+GARUDX_CONFIG.whatsappNumber+'?text='+encodeURIComponent('Hi GARUDX, I am interested in '+p.name+'.');a.target='_blank';a.rel='noopener';c.append(h,d,price,a);document.getElementById('products').append(c)});document.getElementById('form').addEventListener('submit',e=>{e.preventDefault();let body=[...new FormData(e.target)].map(([k,v])=>k+': '+v).join('\n');let url='https://wa.me/'+GARUDX_CONFIG.whatsappNumber+'?text='+encodeURIComponent('GARUDX website enquiry\n'+body);window.open(url,'_blank','noopener')});</script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b16">
+<meta name="description" content="GARUDX Technologies builds apps, websites and custom software. Explore digital products or request a custom build.">
+<title>GARUDX Technologies | Build. Innovate. Lead.</title>
+<style>
+:root{--bg:#080b16;--panel:#10182a;--line:#26334d;--text:#f4f7ff;--muted:#aab5ca;--cyan:#55e5f5;--violet:#9c83ff;--gold:#ffd47b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#182448 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.65 Inter,system-ui,Arial,sans-serif}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff16}.brand{font-weight:950;font-size:24px;letter-spacing:2px}.brand span{color:var(--cyan)}nav{display:flex;gap:25px}nav a{color:#c4cce0;text-decoration:none;font-size:14px}nav a:hover{color:var(--cyan)}
+.hero{padding:100px 0 82px;max-width:850px}.kicker{color:var(--cyan);font-size:12px;letter-spacing:3px;font-weight:800}.hero h1{font-size:clamp(46px,8vw,82px);line-height:1.02;letter-spacing:-3px;margin:18px 0}.gradient{background:linear-gradient(95deg,var(--cyan),var(--violet),var(--gold));color:transparent;background-clip:text}.lead{font-size:19px;color:var(--muted);max-width:680px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:10px;background:linear-gradient(110deg,#6b5cff,#13b9d5);color:white;text-decoration:none;font-weight:800;border:0;cursor:pointer;font:inherit;font-weight:800}.btn.secondary{background:#ffffff08;border:1px solid #52617e;color:var(--text)}.btn:hover{filter:brightness(1.12);transform:translateY(-1px)}
+section{padding:68px 0;border-top:1px solid #ffffff12}.section-head{max-width:700px;margin-bottom:28px}h2{font-size:clamp(30px,5vw,44px);line-height:1.15;margin:10px 0 12px;letter-spacing:-1px}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}.card{background:linear-gradient(145deg,#151f35,#0e1525);border:1px solid var(--line);border-radius:18px;padding:24px;min-height:190px}.card h3{margin:8px 0;font-size:20px}.card p{color:var(--muted);margin:0 0 16px}.symbol{font-size:25px;color:var(--cyan)}.product{display:flex;flex-direction:column;align-items:flex-start}.product .btn{margin-top:auto}.empty{border:1px dashed #52617e;border-radius:18px;padding:26px;color:var(--muted);grid-column:1/-1}
+.build{background:linear-gradient(120deg,#111c32,#15112b);border:1px solid #4b4c78;border-radius:24px;padding:clamp(24px,5vw,48px);display:grid;grid-template-columns:1fr .9fr;gap:35px;align-items:center}.build h2{font-size:clamp(34px,5vw,48px)}.build .points{color:#d1d8e8;padding-left:20px}.build .points li{margin:8px 0}
+form{background:#0b1222;border:1px solid var(--line);padding:24px;border-radius:18px}label{display:block;color:#c4cce0;font-size:13px;margin:12px 0 5px}input,select,textarea{width:100%;padding:12px 13px;border:1px solid #34435f;border-radius:9px;background:#080e1c;color:white;font:inherit}textarea{resize:vertical}input:focus,select:focus,textarea:focus{outline:2px solid #55e5f577;border-color:var(--cyan)}form button{width:100%;margin-top:17px}.fine{font-size:12px;color:#8996ae;margin-top:10px}
+footer{padding:28px 0;color:#8e9bb4;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:760px){.wrap{width:min(100% - 28px,1120px)}header{height:auto;min-height:72px;align-items:flex-start;padding:18px 0;gap:15px;flex-direction:column}nav{gap:16px;flex-wrap:wrap}.hero{padding:70px 0 58px}.grid{grid-template-columns:1fr}.build{grid-template-columns:1fr}section{padding:52px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><a class="brand" href="#" style="color:inherit;text-decoration:none">GARUD<span>X</span></a><nav><a href="#products">Apps</a><a href="#custom-build">Custom Build</a><a href="#services">Services</a><a href="#contact">Contact</a></nav></header>
+<main>
+<section class="hero" style="border:0">
+<div class="kicker">GARUDX TECHNOLOGIES</div>
+<h1>Ideas into <span class="gradient">digital reality.</span></h1>
+<p class="lead">Discover ready-made apps, or work with GARUDX to build an app, website or software solution around your idea.</p>
+<div class="actions"><a class="btn" href="#custom-build">Request a custom build ↗</a><a class="btn secondary" href="#products">Explore apps</a></div>
+</section>
+
+<section id="products"><div class="section-head"><div class="kicker">OUR PRODUCTS</div><h2>Apps you can use.</h2><p class="muted">Explore our available digital products. Select a product to ask about features, pricing and purchase.</p></div><div class="grid" id="product-list"></div></section>
+
+<section id="custom-build">
+<div class="build">
+<div><div class="kicker">HAVE AN IDEA?</div><h2>Your idea.<br><span class="gradient">Our build.</span></h2>
+<p class="muted">Need an app or website made specifically for you? Tell us what you have in mind. We’ll discuss the requirements and next steps with you.</p>
+<ul class="points"><li>Custom Android and web applications</li><li>Business and portfolio websites</li><li>Dashboards and useful software tools</li><li>Project discussion before development</li></ul>
+<a class="btn" href="#project-form">Start your project ↗</a></div>
+<div><div class="kicker">CUSTOM PROJECT REQUEST</div><h3>Let's build something useful.</h3><p class="muted">Share a few details. Your request will open in WhatsApp so you can send it directly to GARUDX.</p></div>
+</div>
+<div style="max-width:760px;margin:28px auto 0" id="project-form">
+<form id="custom-form">
+<label for="customer-name">Your name</label><input id="customer-name" name="name" autocomplete="name" placeholder="Enter your name" required>
+<label for="customer-contact">Your email or phone (optional)</label><input id="customer-contact" name="contact" placeholder="How can we reach you?">
+<label for="project-type">What do you want us to build?</label><select id="project-type" name="project"><option>Android app</option><option>Website</option><option>Web application</option><option>Business software / dashboard</option><option>Other custom project</option></select>
+<label for="platform">Preferred platform</label><select id="platform" name="platform"><option>Android</option><option>Website / browser</option><option>Android and website</option><option>Not sure yet</option></select>
+<label for="project-details">Describe your idea and required features</label><textarea id="project-details" name="details" rows="5" placeholder="What should the app or website do?" required></textarea>
+<label for="timeline">When do you need it? (optional)</label><select id="timeline" name="timeline"><option>Flexible / discuss later</option><option>As soon as possible</option><option>Within a month</option><option>Within 2–3 months</option></select>
+<button class="btn" type="submit">Send custom project request on WhatsApp ↗</button>
+<p class="fine">This form does not charge you or place an order. It prepares a WhatsApp message for you to review and send.</p>
+</form></div>
+</section>
+
+<section id="services"><div class="section-head"><div class="kicker">WHAT WE DO</div><h2>Technology made practical.</h2><p class="muted">From a simple business website to a custom application, we help turn requirements into working digital products.</p></div><div class="grid">
+<article class="card"><div class="symbol">◈</div><h3>App development</h3><p>Custom Android and web apps designed around your needs.</p></article>
+<article class="card"><div class="symbol">⌘</div><h3>Website development</h3><p>Responsive websites for businesses, creators and new ventures.</p></article>
+<article class="card"><div class="symbol">✳</div><h3>Custom software</h3><p>Purpose-built tools, dashboards and digital workflows.</p></article>
+</div></section>
+
+<section id="contact"><div class="section-head"><div class="kicker">CONTACT GARUDX</div><h2>Let's talk about your project.</h2><p class="muted">For product enquiries, custom development or general questions, message us directly.</p><a class="btn" id="general-whatsapp" href="#">Chat on WhatsApp ↗</a></div></section>
+</main>
+<footer><span>© <span id="year"></span> GARUDX Technologies</span><span>Build. Innovate. Lead.</span></footer>
+</div>
+<script src="store-config.js"></script>
+<script>
+const cfg=window.GARUDX_CONFIG||{whatsappNumber:"916366291897",products:[]};
+const wa=(msg)=>"https://wa.me/"+cfg.whatsappNumber+"?text="+encodeURIComponent(msg);
+document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("general-whatsapp").href=wa("Hi GARUDX Technologies, I have an enquiry.");
+const list=document.getElementById("product-list");
+(cfg.products||[]).filter(p=>p.name&&p.name!=="Your first app").forEach(p=>{
+ const card=document.createElement("article");card.className="card product";
+ const icon=document.createElement("div");icon.className="symbol";icon.textContent="▣";
+ const h=document.createElement("h3");h.textContent=p.name;
+ const d=document.createElement("p");d.textContent=p.description||"GARUDX digital product.";
+ const price=document.createElement("strong");price.textContent=p.price||"Contact for price";
+ const a=document.createElement("a");a.className="btn";a.textContent="Enquire / Buy";a.href=p.link||wa("Hi GARUDX, I am interested in "+p.name+".");a.target="_blank";a.rel="noopener";
+ card.append(icon,h,d,price,a);list.append(card);
+});
+if(!list.children.length){const empty=document.createElement("div");empty.className="empty";empty.textContent="New apps are coming soon. In the meantime, you can request a custom app or website using the project form below.";list.append(empty);}
+document.getElementById("custom-form").addEventListener("submit",e=>{
+ e.preventDefault();const data=new FormData(e.currentTarget);
+ const msg=["GARUDX CUSTOM PROJECT REQUEST","Name: "+data.get("name"),"Email / phone: "+(data.get("contact")||"Not provided"),"Project: "+data.get("project"),"Platform: "+data.get("platform"),"Idea and features: "+data.get("details"),"Timeline: "+data.get("timeline")].join("\n");
+ window.open(wa(msg),"_blank","noopener");
+});
+</script>
+</body></html>
