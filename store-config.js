@@ -1,5 +1,5 @@
-// Public contact details only. Keep owner login credentials in a secure auth provider, never in this file.
-window.GARUDX_CONFIG={
-  whatsappNumber:"916366291897",
-  products:[{name:"Your first app",description:"Replace this sample with your app details.",price:"Contact for price",link:""}]
+// Public catalogue and contact settings. Never put passwords, API secrets or private customer data here.
+window.GARUDX_CONFIG = {
+  whatsappNumber: "916366291897",
+  products: []
 };
