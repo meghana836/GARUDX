@@ -115,7 +115,7 @@ if(products.length){
  const bottom=document.createElement("div");bottom.className="product-bottom";
  const price=document.createElement("span");price.className="price";price.textContent=p.price||"Contact for price";
  const link=document.createElement("a");link.className="small-link";link.textContent="Enquire / Buy ↗";link.href=p.link||wa("Hi GARUDX, I am interested in "+p.name+".");link.target="_blank";link.rel="noopener";
- bottom.append(price,link);card.append(title,desc,bottom);list.append(card);
+ if(p.demo){const demo=document.createElement("a");demo.className="small-link";demo.textContent="Live demo ↗";demo.href=p.demo;demo.target="_blank";demo.rel="noopener";bottom.append(price,demo,link);}else{bottom.append(price,link);}card.append(title,desc,bottom);list.append(card);
  });
 }
 if(!list.children.length){const empty=document.createElement("div");empty.className="empty-products";const title=document.createElement("b");title.textContent="Our product shelf is getting ready.";const msg=document.createElement("span");msg.textContent="New GARUDX digital products will be listed here as they become available. Check back for product updates.";empty.append(title,msg);list.append(empty);}
